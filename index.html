@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Crypto Tracker App</title>
+  </head>
+
+  <body>
+    <nav>
+      <div class="left-nav">
+        <a href="index.html" class="title">CRYPTO TRACKER</a>
+      </div>
+      <div class="right-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="#" class="nav-link">Favorites</a>
+
+        <dv class="search-container">
+          <input
+            type="text"
+            name=""
+            id="search-box"
+            placeholder="search coin.."
+            autocomplete="off"
+          />
+          <i class="fa-solid fa-magnifying-glass-dollar"></i>
+          <div class="dialog-box" id="search-dialog">
+            <div class="dialog-content">
+              <span id="close-dialog" class="close-btn">&times;</span>
+              <h2>Search Result</h2>
+              <ul id="search-result">
+                <!-- TODO: search result -->
+              </ul>
+            </div>
+          </div>
+        </dv>
+      </div>
+    </nav>
+
+    <main>
+      <table id="crypto-table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Icon</th>
+            <th>Name</th>
+            <th>
+              Price
+              <i id="sort-price-asc" class="fa-solid fa-angle-up"></i>
+              <i id="sort-price-desc" class="fa-solid fa-angle-down"></i>
+            </th>
+            <th>
+              Volume
+              <i id="sort-vol-asc" class="fa-solid fa-angle-up"></i>
+              <i id="sort-vol-desc" class="fa-solid fa-angle-down"></i>
+            </th>
+            <th>
+              Market Cap
+              <i id="sort-mcap-asc" class="fa-solid fa-angle-up"></i>
+              <i id="sort-mcap-desc" class="fa-solid fa-angle-down"></i>
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- TODO: data by js -->
+        </tbody>
+      </table>
+    </main>
+    <script
+      src="https://kit.fontawesome.com/374b210ac5.js"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
