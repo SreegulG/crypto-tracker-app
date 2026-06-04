@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="style.css" />
-    <title>Crypto Tracker App</title>
+    <title>Favorite coins</title>
   </head>
 
   <body>
@@ -39,10 +39,11 @@
     </nav>
 
     <main>
-      <table id="crypto-table">
+      <h1>Favorite coins</h1>
+      <table id="favorite-table">
         <thead>
           <tr>
-            <th>#</th>
+            <th>No</th>
             <th>Icon</th>
             <th>Name</th>
             <th>
@@ -67,6 +68,9 @@
           <!-- TODO: data by js -->
         </tbody>
       </table>
+      <p id="no-favorite" style="display: none; text-align: center">
+        You haven't liked any coins!!!
+      </p>
     </main>
     <script
       src="https://kit.fontawesome.com/374b210ac5.js"
