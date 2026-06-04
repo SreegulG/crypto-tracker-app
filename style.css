@@ -161,8 +161,22 @@ tr:hover {
   color: green;
 }
 
-.favorite-star {
-  cursor: pointer;
+.favorite-star,
+.remove-icon {
   padding: 8px;
   display: inline-block;
+}
+
+h1 {
+  text-align: center;
+}
+
+.favorite-star:hover {
+  cursor: pointer;
+  color: green;
+}
+
+.remove-icon:hover {
+  cursor: pointer;
+  color: red;
 }
