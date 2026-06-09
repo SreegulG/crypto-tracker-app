@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chart</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="coin.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+    />
+  </head>
+  <body>
+    <nav>
+      <div class="left-nav">
+        <a href="index.html" class="title">CRYPTO TRACKER</a>
+      </div>
+      <div class="right-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="favorite.html" class="nav-link">Favorites</a>
+
+        <dv class="search-container">
+          <input
+            type="text"
+            name=""
+            id="search-box"
+            placeholder="search coin.."
+            autocomplete="off"
+          />
+          <i class="fa-solid fa-magnifying-glass-dollar"></i>
+          <div class="dialog-box" id="search-dialog">
+            <div class="dialog-content">
+              <span id="close-dialog" class="close-btn">&times;</span>
+              <h2>Search Result</h2>
+              <ul id="search-result">
+                <!-- TODO: search result -->
+              </ul>
+            </div>
+          </div>
+        </dv>
+      </div>
+    </nav>
+
+    <main>
+      <div id="coin-container" class="container">
+        <div id="sidebar" class="sidebar">
+          <img id="coin-image" src="" alt="Coin Image" />
+          <h3 id="coin-name" class="heading"></h3>
+          <p id="coin-description" class="description"></p>
+          <div id="market-data" class="market-data">
+            <div class="market-data-item">
+              <span class="heading">Rank:</span>
+              <span id="coin-rank"></span>
+            </div>
+            <div class="market-data-item">
+              <span class="heading">Current Price:</span>
+              <span id="coin-price"></span>
+            </div>
+            <div class="market-data-item">
+              <span class="heading">Market Cap:</span>
+              <span id="coin-market-cap"></span>
+            </div>
+            <div class="button-wrapper">
+              <button id="add-to-fav-btn">Add to Favorites</button>
+            </div>
+          </div>
+        </div>
+        <div id="chart-section" class="chart-section">
+          <div class="button-container">
+            <button id="24h">24h</button>
+            <button id="30d">30d</button>
+            <button id="3m">3m</button>
+          </div>
+          <canvas id="coin-chart"></canvas>
+        </div>
+      </div>
+    </main>
+    <script
+      src="https://kit.fontawesome.com/374b210ac5.js"
+      crossorigin="anonymous"
+    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  </body>
+</html>
