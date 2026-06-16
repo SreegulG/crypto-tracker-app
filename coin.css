@@ -1,6 +1,12 @@
 :root {
   --button-bg-color: #f0f0f0;
   --button-bg-color-active: #eebc1d;
+  --nav-bg-color: #333;
+  --nav-link-color: white;
+  --nav-link-bg-color: #f16222;
+  --nav-link-bg-hover-color: #da561ae8;
+  --title-hove-color: #ff7643;
+  --fav-btn-color: #f16222;
   --font-size: 16px;
   --border-radius: 8px;
 }
@@ -59,4 +65,91 @@
   padding-bottom: 15px;
   padding-top: 0;
   text-align: justify;
+}
+
+.description {
+  width: 100%;
+  font-family: "Montserrat", "sans-serif";
+  padding: 15px;
+  text-align: justify;
+}
+
+.market-data-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+nav {
+  background-color: var(--nav-bg-color);
+  padding: 1em;
+  display: flex;
+  justify-content: space-between;
+  align-item: center;
+  width: 100%;
+  box-sizing: border-box;
+  position: relative;
+}
+
+.nav-link {
+  color: var(--nav-link-color);
+  text-decoration: none;
+  margin-right: 1em;
+  background-color: var(--nav-link-bg-color);
+  padding: 8px 12px;
+  border-radius: 5px;
+}
+
+.nav-link:hover {
+  background-color: var(--nav-link-bg-hover-color);
+}
+
+.left-nav,
+.right-nav {
+  display: flex;
+  align-items: center;
+}
+
+.title {
+  color: var(--title-color);
+  margin-left: auto;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.5rem;
+  font-family: "Arial", "sans-serif";
+  letter-spacing: 1px;
+  transition: color 0.3s ease;
+}
+
+.title:hover {
+  color: var(--title-hove-color);
+}
+
+.button-wrapper {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+#add-to-fav-btn {
+  border: none;
+  padding: 10px 15px;
+  background-color: var(--fav-btn-color);
+  border-radius: 10px;
+  color: var(--nav-link-color);
+}
+
+@media (max-width: 480px) {
+  .description {
+    padding: 10px;
+  }
+
+  .market-data {
+    padding: 10px;
+  }
+
+  .button-container button {
+    padding: 5px 10px;
+    font-size: 14px;
+  }
 }
