@@ -81,6 +81,11 @@ const renderFavorites = (coins) => {
   </td>
   `;
     tableBody.appendChild(row);
+    row.addEventListener("click", (event) => {
+      if (!event.target.closest(".remove-icon")) {
+        window.location.href = `coin.html?id=${coin.id}`;
+      }
+    });
   });
 };
 
