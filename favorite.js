@@ -89,6 +89,7 @@ const renderFavorites = (coins) => {
   });
 };
 
+
 document
   .querySelector("#favorite-table tbody")
   .addEventListener("click", (event) => {
