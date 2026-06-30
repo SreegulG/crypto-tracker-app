@@ -30,6 +30,9 @@ const getFavorites = () => JSON.parse(localStorage.getItem("favorites")) || [];
 const renderCoinRow = (coin, index, start, favorites) => {
   const isFavorites = favorites.includes(coin.id);
   const row = document.createElement("tr");
+
+  row.setAttribute("data-id", coin.id);
+  row.classList.add("coin-row");
   row.innerHTML = `
   <td>${start + index}</td>
   <td><img src = "${coin.image}" width = "24" height="24"></td>
@@ -100,8 +103,16 @@ const handleFavoriteClick = (coinId, iconElement) => {
 
 document.addEventListener("click", (event) => {
   const icon = event.target.closest(".favorite-star");
-  if (!icon) return;
-  event.stopPropagation();
-  const coinId = icon.dataset.id;
-  handleFavoriteClick(coinId, icon);
+  if (icon) {
+    event.stopPropagation();
+    const coinId = icon.dataset.id;
+    handleFavoriteClick(coinId, icon);
+  }
+
+  const row = event.target.closest(".coin-row");
+  console.log(row);
+  if (row) {
+    const coinId = row.getAttribute("data-id");
+    window.location.href = `coin.html?id=${coinId}`;
+  }
 });
